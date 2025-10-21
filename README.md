@@ -1,10 +1,10 @@
-# 🚢 Titanic Survival Prediction (Machine Learning Project)
+# Titanic Survival Prediction (Machine Learning Project)
 
 # Overview
 This project predicts passenger survival on the Titanic using machine learning models.  
 It demonstrates end-to-end data preprocessing, feature engineering, model training, and evaluation — a perfect example of applied data science using Python.
 
-# ⚙️ Technologies Used
+# Technologies Used
   Programming Language:** Python  
   Libraries:** Pandas, NumPy, Seaborn, Matplotlib, Scikit-learn  
   Models:** Logistic Regression, K-Nearest Neighbors (KNN), Naïve Bayes, Decision Tree, Support Vector Classifier (SVC)
@@ -53,6 +53,4 @@ Hence, SVC was selected as the **final model**.
 - Comparing multiple classification models for better insights.  
 - Evaluating models using classification metrics.  
 
----
-
-### 📂 Repository Structure
+### 📂 Repo
