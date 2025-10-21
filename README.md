@@ -52,5 +52,3 @@ Hence, SVC was selected as the **final model**.
 - Encoding categorical data and scaling numerical features.  
 - Comparing multiple classification models for better insights.  
 - Evaluating models using classification metrics.  
-
-### 📂 Repo
